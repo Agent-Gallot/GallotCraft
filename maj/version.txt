@@ -1,7 +1,2 @@
-22
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-22.zip.001
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-22.zip.002
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-22.zip.003
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-22.zip.004
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-22.zip.005
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-22.zip.006
+23
+https://github.com/Agent-Gallot/GallotCraft/releases/download/v23/Correctif-23.zip
