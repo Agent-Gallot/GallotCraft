@@ -1,2 +1,2 @@
-25
-https://github.com/Agent-Gallot/GallotCraft/releases/download/v25/Correctif-25.zip
+26
+https://github.com/Agent-Gallot/GallotCraft/releases/download/v26/Correctif-26.zip
