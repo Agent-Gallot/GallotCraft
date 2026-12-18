@@ -1,7 +1,7 @@
-20
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-20.zip.001
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-20.zip.002
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-20.zip.003
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-20.zip.004
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-20.zip.005
-https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-20.zip.006
+21
+https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-21.zip.001
+https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-21.zip.002
+https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-21.zip.003
+https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-21.zip.004
+https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-21.zip.005
+https://raw.githubusercontent.com/Agent-Gallot/GallotCraft/main/maj/Correctif-21.zip.006
