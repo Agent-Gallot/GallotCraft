@@ -1,2 +1,2 @@
-32
-https://github.com/Agent-Gallot/GallotCraft/releases/download/v32/Correctif-32.zip
+34
+https://github.com/Agent-Gallot/GallotCraft/releases/download/v34/Correctif-34.zip
