@@ -1,2 +1,2 @@
-40.1
-https://github.com/Agent-Gallot/GallotCraft/releases/download/v40.1/Correctif-40.1.zip
+40.2
+https://github.com/Agent-Gallot/GallotCraft/releases/download/v40.2/Correctif-40.2.zip
